@@ -93,9 +93,15 @@ Note that existing output files with the same names may be overwritten.
 
 The published dataset has been verified against the 100 original simulation output files.
 
+The dataset generation script (generate_dataset.sh) has been tested by rerunning all 100 simulations using the original simulation parameters and random seed.
+
+The regenerated dataset matches the original dataset exactly. All 1,200 rows and 10 columns were compared without numerical tolerance. Identical SHA-256 checksums further confirmed that the original, regenerated, and repository datasets on Ubuntu were byte-for-byte identical.
+
 All reported machine learning metrics were reproduced to three decimal places using the included dataset and original analysis scripts.
 
-The dataset generation script was reconstructed from the original terminal commands after the study. A complete new execution of all 100 simulations using this script has not yet been verified.
+The figure generation script has also been successfully tested.
+
+These reproducibility tests were performed using the existing experimental environment. Reproduction in a fresh ns-3 installation has not been evaluated.
 
 ## Author
 
